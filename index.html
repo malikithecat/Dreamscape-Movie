@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dreamscape-Movie</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="scene-container"></div>
+  <div id="fade-overlay"></div>
+
+  <div id="narration-box" aria-live="polite">
+    <p id="narration-text"></p>
+  </div>
+
+  <div id="start-screen">
+    <button id="start-btn" type="button">Enter Dreamscape</button>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
